@@ -70,3 +70,16 @@ The uploaded Excel workbook contains four sheets:
 
 This project provided practical experience in manual testing activities, including test scenario preparation, test case design, test execution, defect reporting, and test result documentation.
 
+## Bug Evidence
+
+### BUG-001: Incorrect Product Images for problem_user
+
+**Linked Test Case:** TC_PRODUCT_009
+
+**Severity:** Medium  
+**Priority:** Medium  
+**Status:** Open
+
+The product images displayed for `problem_user` were incorrect.
+
+![BUG-001 Product Image Issue](BUG-001_Product_Image_Issue.png)
